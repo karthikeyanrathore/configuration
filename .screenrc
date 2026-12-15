@@ -1,3 +1,9 @@
+# Let alternate-screen apps (Claude Code fullscreen, vim, less) restore your shell on exit
+altscreen on
+
+# Advertise 256 colors so Claude Code's theme isn't degraded to a dull palette
+term screen-256color
+
 # Turn off that annoying start up message
 startup_message off
  
